@@ -1,0 +1,112 @@
+HTML
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Navalha & Estilo | Agendamento Online</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="logo">💈 NAVALHA & ESTILO</div>
+        <nav>
+            <a href="#servicos">Serviços</a>
+            <a href="#agendamento">Agendar</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Seu Estilo, Seu Momento.</h1>
+        <p>Agende seu horário em menos de 1 minuto diretamente pelo WhatsApp.</p>
+        <a href="#agendamento" class="btn-primary">Agendar Agora</a>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="container">
+        <h2 class="section-title">Nossos Serviços</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <h3>Corte de Cabelo</h3>
+                <p class="preco">R$ 60,00</p>
+                <p>Corte moderno ou tradicional com acabamento perfeito.</p>
+            </div>
+            <div class="card">
+                <h3>Barba Completa</h3>
+                <p class="preco">R$ 60,00</p>
+                <p>Toalha quente, alinhamento e hidratação da barba.</p>
+            </div>
+            <div class="card">
+                <h3>Combo (Cabelo + Barba)</h3>
+                <p class="preco">R$ 110,00</p>
+                <p>O pacote completo para dar aquele tapa no visual.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Agendamento -->
+    <section id="agendamento" class="container">
+        <div class="booking-box">
+            <h2>📅 Consultar & Agendar Horário</h2>
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="nome">Seu Nome:</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome completo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="servico">Selecione o Serviço:</label>
+                    <select id="servico" required>
+                        <option value="">Escolha um serviço...</option>
+                        <option value="Corte de Cabelo (R$ 60)">Corte de Cabelo - R$ 60,00</option>
+                        <option value="Barba Completa (R$ 60)">Barba Completa - R$ 60,00</option>
+                        <option value="Combo Cabelo + Barba (R$ 110)">Combo (Cabelo + Barba) - R$ 110,00</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="barbeiro">Barbeiro de Preferência:</label>
+                    <select id="barbeiro" required>
+                        <option value="Qualquer profissional disponível">Qualquer profissional</option>
+                        <option value="Carlos (Especialista em Degradê)">Carlos</option>
+                        <option value="Mateus (Especialista em Barba)">Mateus</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="data">Data:</label>
+                        <input type="date" id="data" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="horario">Horário Disponível:</label>
+                        <select id="horario" required>
+                            <option value="">Selecione o horário...</option>
+                            <option value="09:00">09:00</option>
+                            <option value="10:00">10:00</option>
+                            <option value="11:00">11:00</option>
+                            <option value="14:00">14:00</option>
+                            <option value="15:00">15:00</option>
+                            <option value="16:00">16:00</option>
+                            <option value="17:00">17:00</option>
+                            <option value="18:00">18:00</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-whatsapp">📲 Confirmar Agendamento no WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Barbearia Navalha & Estilo. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
